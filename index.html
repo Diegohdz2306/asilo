@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visita al Asilo</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+<div class="container">
+
+    <!-- Encabezado -->
+    <header id="inicio" class="mt-3">
+        <h1>Visita al Asilo: Compartiendo Sonrisas</h1>
+        <p class="lead">Una actividad social para acompañar, escuchar y alegrar a nuestros abuelitos</p>
+        <a href="#actividades" class="btn btn-warning">Conoce la actividad</a>
+    </header>
+
+    <!-- Bienvenida -->
+    <div class="alert alert-info mt-4" role="alert">
+        <i class="bi bi-heart-fill text-danger"></i>
+        ¡Hola! Te invitamos a nuestra visita al asilo. Llevaremos música, juegos,
+        donativos y, sobre todo, mucho cariño.
+    </div>
+
+    <!-- Menú de navegación -->
+    <nav class="navbar navbar-expand-lg bg-light rounded mb-4"
+        aria-label="Secciones de la página">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#inicio">Visita al Asilo</a>
+
+            <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu"
+                aria-controls="menu"
+                aria-expanded="false"
+                aria-label="Abrir o cerrar menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <div class="navbar-nav gap-2">
+                    <a href="#actividades" class="btn btn-primary">Actividades</a>
+                    <a href="#donativos" class="btn btn-success">Donativos</a>
+                    <a href="#horario" class="btn btn-warning">Horario</a>
+                    <a href="#registro" class="btn btn-secondary">Regístrate</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Presentación -->
+    <section class="mt-4">
+        <h2>¿De qué trata la actividad?</h2>
+        <p>
+            Visitaremos un asilo de nuestra comunidad para pasar una tarde con los adultos mayores.
+            Muchos de ellos reciben pocas visitas, así que un rato de plática, una canción
+            o un juego de lotería puede hacer una gran diferencia en su día.
+        </p>
+        <div class="row g-3 text-center">
+            <div class="col-6 col-md-3">
+                <div class="dato p-3 rounded shadow-sm">
+                    <i class="bi bi-calendar-event"></i>
+                    <h5 class="mt-2">Fecha</h5>
+                    <p class="mb-0">Sábado 20 de diciembre</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="dato p-3 rounded shadow-sm">
+                    <i class="bi bi-clock"></i>
+                    <h5 class="mt-2">Hora</h5>
+                    <p class="mb-0">10:00 a 14:00 h</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="dato p-3 rounded shadow-sm">
+                    <i class="bi bi-geo-alt"></i>
+                    <h5 class="mt-2">Lugar</h5>
+                    <p class="mb-0">Asilo de mi comunidad</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="dato p-3 rounded shadow-sm">
+                    <i class="bi bi-people"></i>
+                    <h5 class="mt-2">Voluntarios</h5>
+                    <p class="mb-0">Todo el grupo</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carrusel -->
+    <section class="mt-4">
+        <h2 class="text-primary">Momentos que queremos vivir</h2>
+
+        <div id="carrusel" class="carousel slide bg-dark" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?auto=format&fit=crop&w=1200&q=80"
+                        class="d-block w-100" alt="Adulta mayor sonriendo">
+                    <div class="carousel-caption">
+                        <h5>Compañía</h5>
+                        <p>Escuchar sus historias es el mejor regalo.</p>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=1200&q=80"
+                        class="d-block w-100" alt="Voluntarios unidos">
+                    <div class="carousel-caption">
+                        <h5>Trabajo en equipo</h5>
+                        <p>Juntos podemos ayudar más.</p>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1516307365426-bea591f05011?auto=format&fit=crop&w=1200&q=80"
+                        class="d-block w-100" alt="Abuelitos conviviendo">
+                    <div class="carousel-caption">
+                        <h5>Alegría</h5>
+                        <p>Música, juegos y risas para todos.</p>
+                    </div>
+                </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button"
+                data-bs-target="#carrusel" data-bs-slide="prev" aria-label="Imagen anterior">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            </button>
+            <button class="carousel-control-next" type="button"
+                data-bs-target="#carrusel" data-bs-slide="next" aria-label="Imagen siguiente">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Tarjetas de actividades -->
+    <section id="actividades" class="mt-4">
+        <h2 class="text-primary">Actividades que haremos</h2>
+
+        <div class="row g-3">
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="card h-100 tarjeta-actividad">
+                    <div class="icono-actividad bg-primary"><i class="bi bi-music-note-beamed"></i></div>
+                    <div class="card-body">
+                        <h3 class="card-title">Música</h3>
+                        <p class="card-text">Cantaremos canciones de su época, como boleros y rancheras.</p>
+                        <a href="#musica" class="btn btn-primary">Ver más</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="card h-100 tarjeta-actividad">
+                    <div class="icono-actividad bg-success"><i class="bi bi-grid-3x3-gap"></i></div>
+                    <div class="card-body">
+                        <h3 class="card-title">Lotería</h3>
+                        <p class="card-text">Jugaremos lotería mexicana con pequeños premios para todos.</p>
+                        <a href="#juegos" class="btn btn-success">Ver más</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="card h-100 tarjeta-actividad">
+                    <div class="icono-actividad bg-warning"><i class="bi bi-chat-heart"></i></div>
+                    <div class="card-body">
+                        <h3 class="card-title">Plática</h3>
+                        <p class="card-text">Escucharemos sus historias y anécdotas de vida.</p>
+                        <a href="#platica" class="btn btn-warning">Ver más</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="card h-100 tarjeta-actividad">
+                    <div class="icono-actividad bg-danger"><i class="bi bi-gift"></i></div>
+                    <div class="card-body">
+                        <h3 class="card-title">Donativos</h3>
+                        <p class="card-text">Entregaremos artículos de higiene, cobijas y alimentos.</p>
+                        <a href="#donativos" class="btn btn-danger">Ver más</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donativos (como el carrito) -->
+    <section id="donativos" class="mt-4">
+        <h2 class="text-primary">Arma tu donativo</h2>
+        <p>Elige qué artículos quieres llevar y mira cómo se va armando tu caja.</p>
+
+        <div class="row justify-content-center g-4 align-items-start">
+            <div class="col-12 col-md-6 col-lg-5">
+                <div class="card h-100 border-success border-2" id="tarjetaDonativo">
+                    <div class="card-body">
+                        <h5 class="card-title text-center mb-3">Artículos que necesitan</h5>
+
+                        <div class="list-group" id="opcionesDonativo">
+                            <button type="button" class="list-group-item list-group-item-action d-flex justify-content-between"
+                                data-articulo="Cobija" data-precio="250">
+                                <span><i class="bi bi-moon-stars"></i> Cobija</span><span>$250</span>
+                            </button>
+                            <button type="button" class="list-group-item list-group-item-action d-flex justify-content-between"
+                                data-articulo="Kit de higiene" data-precio="120">
+                                <span><i class="bi bi-droplet"></i> Kit de higiene</span><span>$120</span>
+                            </button>
+                            <button type="button" class="list-group-item list-group-item-action d-flex justify-content-between"
+                                data-articulo="Paquete de pañales para adulto" data-precio="180">
+                                <span><i class="bi bi-box-seam"></i> Pañales para adulto</span><span>$180</span>
+                            </button>
+                            <button type="button" class="list-group-item list-group-item-action d-flex justify-content-between"
+                                data-articulo="Despensa básica" data-precio="200">
+                                <span><i class="bi bi-basket"></i> Despensa básica</span><span>$200</span>
+                            </button>
+                        </div>
+
+                        <p id="mensajeDonativo" class="text-success fw-bold text-center mt-3" aria-live="polite"></p>
+
+                        <div class="text-center">
+                            <button type="button" class="btn btn-danger" id="retirarDonativo">
+                                <i class="bi bi-dash-circle"></i> Quitar último artículo
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-5">
+                <div class="card shadow-sm">
+                    <div class="card-header bg-dark text-white">
+                        <h5 class="mb-0">
+                            <i class="bi bi-box2-heart"></i>
+                            Mi caja de donativos
+                            <span id="contadorDonativos" class="badge bg-warning text-dark">0</span>
+                        </h5>
+                    </div>
+
+                    <ul id="listaDonativos" class="list-group list-group-flush">
+                        <li class="list-group-item text-secondary">Tu caja está vacía.</li>
+                    </ul>
+
+                    <div class="card-body">
+                        <hr>
+                        <h5>Valor aproximado del donativo:</h5>
+                        <h3 id="totalDonativo" class="text-success">$0.00</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section id="testimonios" class="mt-4">
+        <h2 class="text-primary">Lo que dicen otros voluntarios</h2>
+        <p class="text-center">Experiencias de visitas anteriores.</p>
+
+        <div class="row g-3">
+            <div class="col-12 col-md-4">
+                <div class="card h-100 text-center shadow">
+                    <div class="card-body">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80"
+                            class="rounded-circle mx-auto foto-testimonio" alt="Foto de Ana">
+                        <h5 class="card-title mt-2">Ana</h5>
+                        <p class="card-text">“Don Ramón me enseñó a jugar dominó y me contó cómo era la ciudad hace 60 años.”</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="card h-100 text-center shadow">
+                    <div class="card-body">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80"
+                            class="rounded-circle mx-auto foto-testimonio" alt="Foto de Luis">
+                        <h5 class="card-title mt-2">Luis</h5>
+                        <p class="card-text">“Cuando tocamos la guitarra, todos empezaron a cantar. Fue increíble.”</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="card h-100 text-center shadow">
+                    <div class="card-body">
+                        <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=200&q=80"
+                            class="rounded-circle mx-auto foto-testimonio" alt="Foto de María">
+                        <h5 class="card-title mt-2">María</h5>
+                        <p class="card-text">“Me di cuenta de que una visita corta les alegra toda la semana.”</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pestañas -->
+    <section class="mt-4">
+        <h2>Conoce más de cada actividad</h2>
+
+        <ul class="nav nav-tabs">
+            <li class="nav-item">
+                <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#musica" type="button">Música</button>
+            </li>
+            <li class="nav-item">
+                <button class="nav-link" data-bs-toggle="tab" data-bs-target="#juegos" type="button">Juegos</button>
+            </li>
+            <li class="nav-item">
+                <button class="nav-link" data-bs-toggle="tab" data-bs-target="#platica" type="button">Plática</button>
+            </li>
+        </ul>
+
+        <div class="tab-content mt-3 p-3 bg-white rounded shadow-sm">
+            <div class="tab-pane fade show active" id="musica">
+                <h3>Música para recordar</h3>
+                <p>Llevaremos una bocina y una guitarra para cantar canciones como
+                    “Cielito lindo”, “Bésame mucho” y otras que ellos nos pidan.</p>
+            </div>
+
+            <div class="tab-pane fade" id="juegos">
+                <h3>Lotería, dominó y memorama</h3>
+                <p>Los juegos de mesa ayudan a ejercitar la memoria y a convivir.
+                    Habrá dulces sin azúcar como premio.</p>
+            </div>
+
+            <div class="tab-pane fade" id="platica">
+                <h3>Escuchar también es ayudar</h3>
+                <p>Nos sentaremos con ellos a platicar sobre su juventud, su familia
+                    y sus consejos. Recuerda hablar despacio y con paciencia.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tabla de horario -->
+    <section class="mt-4">
+        <h2 id="horario">Horario de la visita</h2>
+
+        <div class="table-responsive">
+            <table class="table table-bordered table-striped">
+                <thead>
+                    <tr>
+                        <th>Hora</th>
+                        <th>Actividad</th>
+                        <th>Responsables</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>10:00</td><td>Llegada y saludo</td><td>Todo el grupo</td></tr>
+                    <tr><td>10:30</td><td>Entrega de donativos</td><td>Equipo 1</td></tr>
+                    <tr><td>11:00</td><td>Música y canto</td><td>Equipo 2</td></tr>
+                    <tr><td>12:00</td><td>Lotería y juegos de mesa</td><td>Equipo 3</td></tr>
+                    <tr><td>13:00</td><td>Plática y convivencia</td><td>Todo el grupo</td></tr>
+                    <tr><td>14:00</td><td>Despedida y foto grupal</td><td>Todo el grupo</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Lista interactiva -->
+    <section id="pendientes" class="mt-4 p-4 bg-white rounded shadow-sm">
+        <h2 class="text-primary">
+            <i class="bi bi-list-check"></i>
+            ¿Qué debo llevar?
+        </h2>
+
+        <p>Agrega las cosas que no debes olvidar el día de la visita.</p>
+
+        <label for="nuevaTarea" class="form-label">Nuevo artículo</label>
+        <div class="input-group mb-3">
+            <input type="text" class="form-control" id="nuevaTarea" placeholder="Ej. Credencial escolar">
+            <button type="button" class="btn btn-primary" id="agregarTarea">
+                <i class="bi bi-plus-circle"></i> Agregar
+            </button>
+        </div>
+
+        <ul id="listaTareas" class="list-group mb-3">
+            <li class="list-group-item">Playera del grupo</li>
+            <li class="list-group-item">Donativo</li>
+            <li class="list-group-item">Lotería y fichas</li>
+        </ul>
+
+        <button type="button" class="btn btn-outline-danger" id="eliminarTarea">
+            <i class="bi bi-trash"></i> Eliminar primer artículo
+        </button>
+    </section>
+
+    <!-- Galería interactiva -->
+    <section id="galeriaInteractiva" class="mt-4 p-4 bg-white rounded shadow-sm">
+        <h2 class="text-primary">Galería de la visita</h2>
+        <p>Pega el enlace de una foto de la actividad para agregarla.</p>
+
+        <label for="urlImagen" class="form-label">Enlace de la imagen</label>
+        <div class="input-group mb-3">
+            <input type="url" class="form-control" id="urlImagen" placeholder="https://ejemplo.com/foto.jpg">
+            <button type="button" class="btn btn-primary" id="agregarImagen">
+                <i class="bi bi-image"></i> Agregar imagen
+            </button>
+        </div>
+
+        <div id="contenedorGaleria" class="row row-cols-1 row-cols-md-3 g-3"></div>
+    </section>
+
+    <!-- Panel lateral -->
+    <section class="mt-4">
+        <h2>Recomendaciones para la visita</h2>
+
+        <button class="btn btn-primary" type="button"
+            data-bs-toggle="offcanvas" data-bs-target="#panelReglas">
+            <i class="bi bi-info-circle"></i> Ver recomendaciones
+        </button>
+
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="panelReglas" aria-labelledby="tituloPanel">
+            <div class="offcanvas-header">
+                <h5 id="tituloPanel">Recomendaciones</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+            </div>
+            <div class="offcanvas-body">
+                <ul>
+                    <li>Llega puntual y saluda con respeto.</li>
+                    <li>Habla despacio y con voz clara.</li>
+                    <li>Pide permiso antes de tomar fotos.</li>
+                    <li>No lleves comida sin consultar al personal.</li>
+                    <li>Sigue las indicaciones de los cuidadores.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulario -->
+    <section id="registro" class="mt-4 p-4 border rounded bg-light">
+        <h2 class="text-center">¡Regístrate como voluntario!</h2>
+        <p class="text-center">Llena el formulario para apartar tu lugar.</p>
+
+        <form id="formularioRegistro">
+            <label for="nombre" class="form-label">¿Cómo te llamas?</label>
+            <input type="text" class="form-control mb-3" id="nombre" placeholder="Escribe tu nombre" required>
+
+            <label for="actividad" class="form-label">¿En qué actividad quieres ayudar?</label>
+            <select class="form-select mb-3" id="actividad" required>
+                <option value="" selected disabled>Elige una opción</option>
+                <option value="musica">Música</option>
+                <option value="juegos">Juegos</option>
+                <option value="platica">Plática</option>
+                <option value="donativos">Donativos</option>
+            </select>
+
+            <p>¿Qué puedes llevar?</p>
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="cobijaCheck">
+                <label class="form-check-label" for="cobijaCheck">Cobija</label>
+            </div>
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="higieneCheck">
+                <label class="form-check-label" for="higieneCheck">Artículos de higiene</label>
+            </div>
+            <div class="form-check mb-3">
+                <input class="form-check-input" type="checkbox" id="juegosCheck">
+                <label class="form-check-label" for="juegosCheck">Juegos de mesa</label>
+            </div>
+
+            <p>¿Ya has participado en una actividad social?</p>
+            <div class="form-check">
+                <input class="form-check-input" type="radio" name="experiencia" id="si">
+                <label class="form-check-label" for="si">Sí</label>
+            </div>
+            <div class="form-check mb-3">
+                <input class="form-check-input" type="radio" name="experiencia" id="no">
+                <label class="form-check-label" for="no">No, será mi primera vez</label>
+            </div>
+
+            <label for="mensaje" class="form-label">Escribe un mensaje para los abuelitos</label>
+            <textarea class="form-control mb-3" id="mensaje" rows="3" placeholder="Escribe tu mensaje"></textarea>
+
+            <div class="d-flex flex-wrap gap-2">
+                <button type="submit" class="btn btn-primary">Enviar registro</button>
+                <button type="reset" class="btn btn-secondary">Limpiar formulario</button>
+            </div>
+        </form>
+    </section>
+
+    <!-- Pie de página -->
+    <footer class="d-flex flex-wrap justify-content-between align-items-center gap-3 mt-4 mb-3 p-3 bg-dark text-white rounded">
+        <p class="mb-0">Visita al Asilo · Compartiendo Sonrisas</p>
+
+        <div class="redes-sociales d-flex gap-3">
+            <a href="https://www.instagram.com/" class="instagram" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.tiktok.com/" class="tiktok" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+            <a href="https://www.facebook.com/" class="facebook" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.whatsapp.com/" class="whatsapp" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+        </div>
+
+        <a href="#inicio" class="btn btn-light">Volver al inicio</a>
+    </footer>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    // Si una imagen no carga, mostramos una de reemplazo
+    document.querySelectorAll("img").forEach(function (img) {
+        img.addEventListener("error", function () {
+            this.onerror = null;
+            this.src = "https://placehold.co/1200x420/2a9d8f/ffffff?text=Visita+al+Asilo";
+        });
+    });
+
+    // Galería
+    document.getElementById("agregarImagen").addEventListener("click", function () {
+        const campo = document.getElementById("urlImagen");
+        const url = campo.value.trim();
+
+        if (!url) {
+            alert("Pega el enlace de una imagen.");
+            return;
+        }
+
+        const columna = document.createElement("div");
+        columna.className = "col";
+
+        const imagen = document.createElement("img");
+        imagen.src = url;
+        imagen.alt = "Foto de la visita al asilo";
+        imagen.className = "imagen-galeria shadow";
+
+        columna.appendChild(imagen);
+        document.getElementById("contenedorGaleria").appendChild(columna);
+        campo.value = "";
+    });
+
+    // Caja de donativos
+    const donativos = [];
+
+    function actualizarDonativos() {
+        const lista = document.getElementById("listaDonativos");
+        const contador = document.getElementById("contadorDonativos");
+        const total = document.getElementById("totalDonativo");
+
+        lista.innerHTML = "";
+        contador.textContent = donativos.length;
+
+        let suma = 0;
+        donativos.forEach(function (d) { suma += d.precio; });
+
+        total.textContent = suma.toLocaleString("es-MX", { style: "currency", currency: "MXN" });
+
+        if (donativos.length === 0) {
+            const vacio = document.createElement("li");
+            vacio.className = "list-group-item text-secondary";
+            vacio.textContent = "Tu caja está vacía.";
+            lista.appendChild(vacio);
+            return;
+        }
+
+        donativos.forEach(function (d) {
+            const elemento = document.createElement("li");
+            elemento.className = "list-group-item list-group-item-success";
+            elemento.textContent = d.articulo + " - $" + d.precio;
+            lista.appendChild(elemento);
+        });
+    }
+
+    document.querySelectorAll("#opcionesDonativo button").forEach(function (boton) {
+        boton.addEventListener("click", function () {
+            donativos.push({
+                articulo: this.dataset.articulo,
+                precio: Number(this.dataset.precio)
+            });
+            document.getElementById("mensajeDonativo").textContent =
+                "¡" + this.dataset.articulo + " agregado a tu caja!";
+            actualizarDonativos();
+        });
+    });
+
+    document.getElementById("retirarDonativo").addEventListener("click", function () {
+        const mensaje = document.getElementById("mensajeDonativo");
+        if (donativos.length > 0) {
+            donativos.pop();
+            mensaje.textContent = "Artículo retirado de tu caja.";
+        } else {
+            mensaje.textContent = "Tu caja ya está vacía.";
+        }
+        actualizarDonativos();
+    });
+
+    // Lista de cosas para llevar
+    document.getElementById("agregarTarea").addEventListener("click", function () {
+        const campo = document.getElementById("nuevaTarea");
+        const texto = campo.value.trim();
+
+        if (!texto) {
+            alert("Escribe un artículo primero.");
+            return;
+        }
+
+        const tarea = document.createElement("li");
+        tarea.className = "list-group-item";
+        tarea.textContent = texto;
+
+        document.getElementById("listaTareas").appendChild(tarea);
+        campo.value = "";
+    });
+
+    document.getElementById("eliminarTarea").addEventListener("click", function () {
+        const lista = document.getElementById("listaTareas");
+        if (lista.firstElementChild) {
+            lista.firstElementChild.remove();
+        }
+    });
+
+    // Formulario de registro
+    document.getElementById("formularioRegistro").addEventListener("submit", function (evento) {
+        evento.preventDefault();
+        const nombre = document.getElementById("nombre").value.trim();
+        alert("¡Gracias, " + nombre + "! Ya estás registrado para la visita al asilo.");
+        this.reset();
+    });
+</script>
+
+</body>
+</html>
